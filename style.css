@@ -1,0 +1,83 @@
+body.bg-gradient {
+  background: linear-gradient(120deg, #f7fafc 0%, #e3e6f3 100%);
+  font-family: 'Noto Sans JP', 'Segoe UI', Arial, sans-serif;
+}
+.sword-kanji {
+  font-weight: bold;
+  font-size: 2.5rem;
+  color: #222;
+  text-shadow: 0 0 8px #6cf, 0 0 16px #fff, 0 0 2px #007bff;
+  border-bottom: 3px solid #6cf;
+  padding-bottom: 4px;
+  display: inline-block;
+  animation: sword-glow 1.5s infinite alternate;
+  letter-spacing: 0.15em;
+  background: linear-gradient(90deg, #e3e6f3 60%, #cce6ff 100%);
+  border-radius: 6px;
+  box-shadow: 0 2px 12px #6cf2;
+}
+@keyframes sword-glow {
+  from { text-shadow: 0 0 8px #6cf, 0 0 16px #fff; }
+  to { text-shadow: 0 0 16px #6cf, 0 0 32px #fff; }
+}
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+}
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+.result-card {
+  background: rgba(255,255,255,0.95);
+  border-radius: 1rem;
+  box-shadow: 0 2px 16px rgba(100,100,200,0.08);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  transition: box-shadow 0.3s;
+}
+.result-card:hover {
+  box-shadow: 0 4px 32px rgba(100,100,200,0.18);
+}
+.result-card :not(.sword-kanji) {
+  font-family: 'Noto Sans JP', 'Segoe UI', Arial, sans-serif;
+}
+.result-card .kanji-highlight {
+  font-weight: bold;
+  color: #1565c0;
+  background: linear-gradient(90deg, #e3e6f3 60%, #cce6ff 100%);
+  border-radius: 4px;
+  padding: 2px 6px;
+  margin: 0 2px;
+  box-shadow: 0 1px 6px #6cf2;
+  text-shadow: 0 0 6px #6cf, 0 0 12px #fff;
+}
+.jp-example {
+  font-size: 1.1rem;
+  color: #2a2a2a;
+}
+.hira-example {
+  font-size: 1rem;
+  color: #6c757d;
+}
+.nep-example {
+  font-size: 1rem;
+  color: #007b5e;
+  margin-top: 0.5rem;
+}
+.speech-btn {
+  background: #6cf;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.3rem;
+  box-shadow: 0 2px 8px #6cf5;
+  margin-left: 8px;
+  cursor: pointer;
+  animation: speech-pulse 1.2s infinite alternate;
+}
+@keyframes speech-pulse {
+  from { box-shadow: 0 2px 8px #6cf5, 0 0 0px #6cf; }
+  to { box-shadow: 0 4px 16px #6cf8, 0 0 12px #6cf; }
+}
